@@ -1,0 +1,33 @@
+button {
+  font-size: 20px;
+  font-weight: bold !important;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+input {
+  width: 40rem;
+  background-color: rgb(70, 44, 44);
+  border: none;
+  color: white;
+  padding: 6px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.food {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+h5 {
+  border: 2px solid rgb(134, 121, 121);
+  border-radius: 10px;
+  background-color: rgb(172, 158, 158);
+  font-size: 15px;
+  padding: 5px;
+}
